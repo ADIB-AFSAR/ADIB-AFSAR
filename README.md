@@ -1,32 +1,82 @@
-# Adib Afsar
+<div align="center">
 
-### Full-Stack Developer · React · TypeScript · Node.js
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:1d4ed8,100:06b6d4&height=220&section=header&text=Adib%20Afsar&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Building%20useful%20web%20products&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Adib Afsar — Full-Stack Developer" />
 
-I build practical web products, from responsive front ends to backend services and business workflows. My recent work includes billing and tax-filing applications, real-time social features, and interactive web experiences.
+<a href="https://github.com/ADIB-AFSAR"><img src="https://img.shields.io/badge/GitHub-ADIB--AFSAR-111827?style=for-the-badge&logo=github" alt="GitHub profile" /></a>
+<a href="mailto:afsaradib786@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-0f766e?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Adib" /></a>
+<a href="https://github.com/ADIB-AFSAR/Portfolio"><img src="https://img.shields.io/badge/Portfolio-Explore%20my%20work-1d4ed8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio repository" /></a>
 
-[Portfolio](https://github.com/ADIB-AFSAR/Portfolio) · [Email](mailto:afsaradib786@gmail.com) · [LinkedIn](https://www.linkedin.com/in/adib-afsar/)
+</div>
 
 ---
 
-## Featured work
+## About
 
-| Project | What it does | Stack |
-| --- | --- | --- |
-| [BillBanao.com](https://github.com/ADIB-AFSAR/BillBanao.com) | Billing and POS workflow for small businesses, with GST calculations, payment tracking, invoice history, and printable receipts. | Next.js, TypeScript, PostgreSQL, Prisma, Tailwind CSS |
-| [LedgerLine / Powerfiling](https://github.com/ADIB-AFSAR/LedgerLine) · [Live site](https://powerfiling.com/) | Tax-filing web application for ITR and GST workflows. | React, Vite, Redux Saga, Node.js, Express |
-| [Connectify](https://github.com/ADIB-AFSAR/Connectify) · [Live app](https://connectify-prod.vercel.app/login) | Social app with posts, media sharing, likes, comments, notifications, and real-time chat. | React, Redux, Firebase |
-| [IG Drones Timeline](https://github.com/ADIB-AFSAR/IG-Drones_Timeline) · [Live demo](https://adib-afsar.github.io/IG-Drones_Timeline/) | Responsive, interactive timeline built during a front-end internship. | JavaScript, HTML, CSS |
-| [Flash News](https://github.com/ADIB-AFSAR/Flash-news) · [Live app](https://flash-news-delta.vercel.app/) | News reader with search, category filters, responsive layouts, and light/dark themes. | React |
+I’m a full-stack developer who enjoys turning real needs into clear, useful web experiences. I work across React interfaces, Node.js services, and data-backed products—from business billing and tax workflows to real-time social features.
 
-## Technologies
+## Selected projects
 
-**Frontend:** React, Next.js, TypeScript, JavaScript, Redux, Tailwind CSS  
-**Backend:** Node.js, Express  
-**Data and services:** PostgreSQL, Prisma, Firebase  
-**Tools:** Git, Vite, Vercel
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## Get in touch
+### 🧾 BillBanao
+Billing and POS workflows for small businesses: GST calculations, payment tracking, invoice history, and printable receipts.
 
-I’m open to full-stack and frontend opportunities, and to collaborating on useful web products.
+**Next.js · TypeScript · PostgreSQL · Prisma**
 
-📧 [afsaradib786@gmail.com](mailto:afsaradib786@gmail.com)
+[View project →](https://github.com/ADIB-AFSAR/BillBanao.com)
+
+</td>
+<td width="50%" valign="top">
+
+### 📊 Powerfiling
+Tax-filing workflows for ITR and GST, with a React frontend and Node.js backend.
+
+**React · Vite · Redux Saga · Node.js · Express**
+
+[Repository →](https://github.com/ADIB-AFSAR/LedgerLine) · [Live site →](https://powerfiling.com/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 💬 Connectify
+A social app with media posts, likes, comments, notifications, and real-time chat.
+
+**React · Redux · Firebase**
+
+[Repository →](https://github.com/ADIB-AFSAR/Connectify) · [Live app →](https://connectify-prod.vercel.app/login)
+
+</td>
+<td width="50%" valign="top">
+
+### 🛰️ IG Drones Timeline
+An interactive, responsive timeline developed during a front-end internship.
+
+**JavaScript · HTML · CSS**
+
+[Repository →](https://github.com/ADIB-AFSAR/IG-Drones_Timeline) · [Live demo →](https://adib-afsar.github.io/IG-Drones_Timeline/)
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+### 🛠️ Tools I work with
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,nodejs,express,postgres,prisma,firebase,redux,tailwind,git&perline=6" alt="React, Next.js, TypeScript, JavaScript, Node.js, Express, PostgreSQL, Prisma, Firebase, Redux, Tailwind CSS, and Git" />
+
+</div>
+
+## Currently open to
+
+Full-stack and frontend roles, and collaboration on useful web products.
+
+<div align="center">
+
+<a href="mailto:afsaradib786@gmail.com"><img src="https://img.shields.io/badge/Let%27s%20talk-afsaradib786%40gmail.com-0f766e?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Adib Afsar" /></a>
+
+</div>
