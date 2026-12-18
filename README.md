@@ -25,7 +25,7 @@ Billing and POS workflows for small businesses: GST calculations, payment tracki
 
 **Next.js · TypeScript · PostgreSQL · Prisma**
 
-[View project →](https://github.com/ADIB-AFSAR/BillBanao.com)
+[View project →](https://github.com/ADIB-AFSAR/BillBanao.com) · [Live demo →](https://bill-banao-com.vercel.app/)
 
 </td>
 <td width="50%" valign="top">
