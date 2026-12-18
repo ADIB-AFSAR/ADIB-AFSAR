@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:1d4ed8,100:06b6d4&height=220&section=header&text=Adib%20Afsar&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Building%20useful%20web%20products&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Adib Afsar — Full-Stack Developer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:1d4ed8,100:06b6d4&height=220&section=header&text=Adib%20Afsar&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Building%20useful%20web%20products&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Adib Afsar, Full-Stack Developer" />
 
 <a href="https://github.com/ADIB-AFSAR"><img src="https://img.shields.io/badge/GitHub-ADIB--AFSAR-111827?style=for-the-badge&logo=github" alt="GitHub profile" /></a>
 <a href="mailto:afsaradib786@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-0f766e?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Adib" /></a>
@@ -12,7 +12,7 @@
 
 ## About
 
-I’m a full-stack developer who enjoys turning real needs into clear, useful web experiences. I work across React interfaces, Node.js services, and data-backed products—from business billing and tax workflows to real-time social features.
+I’m a full-stack developer who enjoys turning real needs into clear, useful web experiences. I work across React interfaces, Node.js services, and data-backed products, from business billing and tax workflows to real-time social features.
 
 ## Selected projects
 
